@@ -1,1 +1,5 @@
-Welcome to the AICapstone wiki!
+## 2026-09-11
+- 아이디어 통합 회의
+
+## 2026-09-18
+- 
